@@ -1,3 +1,5 @@
+namespace: "demo-app-helm"
+
 replicaCount: 1
 
 image:

@@ -49,6 +49,13 @@ app.kubernetes.io/instance: {{ .Release.Name }}
 {{- end -}}
 
 {{/*
+Namespace to deploy into, falling back to the release namespace
+*/}}
+{{- define "demo-app.namespace" -}}
+{{- .Values.namespace | default .Release.Namespace -}}
+{{- end -}}
+
+{{/*
 Create the name of the service account to use
 */}}
 {{- define "demo-app.serviceAccountName" -}}
