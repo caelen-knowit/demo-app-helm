@@ -1,0 +1,4 @@
+{{ include "demo-app.fullname" . }} has been deployed.
+
+Check status with:
+  kubectl --namespace {{ .Release.Namespace }} get pods -l "app.kubernetes.io/instance={{ .Release.Name }}"
